@@ -74,4 +74,4 @@ Part of the intelligence environment we’re building at EPIC World.
 
 <br clear="left">
 
-<a href="https://ndixit117.github.io/NDixit117/"><picture><source media="(max-width: 600px)" srcset="docs/places-small.webp"><img src="docs/places.webp" width="100%" alt="A paper map of India. The pink thread runs on through five places, one after another. 1, Kanpur: Where I grew up. 2, Tezpur: Where I learnt to code. 3, Nashik: Where I started a company. 4, Kashipur: Where I studied business. 5, Bangalore: Building at EPIC World. There the needle waits."></picture></a>
+<a href="https://ndixit117.github.io/NDixit117/"><picture><source media="(max-width: 600px)" srcset="docs/places-small.webp"><img src="docs/places.webp" width="100%" alt="A paper map of India. The pink thread runs on through six places, one after another. 1, Kanpur: Where I grew up. 2, Tezpur: Where I learnt to think in systems. 3, Nashik: Where I started a company. 4, Kashipur: Where I studied business. 5, Pune: Where I learnt how orgs grow. 6, Bangalore: Building at EPIC World. There the needle waits."></picture></a>
