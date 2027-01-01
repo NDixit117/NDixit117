@@ -1,0 +1,77 @@
+/* the page you can play with, and the projects under it */
+@font-face{font-family:Archivo;src:url(Archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+.open{--page:#fff;--ink:#181c22;--soft:#59636e;--line:#d1d9e0;--pink:#d6006f;--peek:0px;position:relative;background:var(--page);color:var(--ink);font:17px/1.45 Archivo,system-ui,sans-serif;color-scheme:light;overflow-x:clip}
+.open.dark{--page:#0d1117;--ink:#e9eef4;--soft:#9aa4af;--line:#3d444d;--pink:#ff4fa6;color-scheme:dark}
+@media(prefers-color-scheme:dark){.open:not(.light){--page:#0d1117;--ink:#e9eef4;--soft:#9aa4af;--line:#3d444d;--pink:#ff4fa6;color-scheme:dark}}
+.open:focus{outline:none}
+.open[hidden],.open [hidden]{display:none!important}
+.open *{box-sizing:border-box}
+.pill{pointer-events:auto;min-height:46px;padding:0 20px;border:1px solid var(--line);border-radius:23px;background:var(--page);color:var(--ink);font:500 16px/1 Archivo,system-ui,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap}
+.open a.pill:hover,.pill:hover{border-color:var(--ink);text-decoration:none}
+.pill:focus-visible,.piece:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.top{position:fixed;z-index:20;top:clamp(8px,1.6vh,14px);left:clamp(12px,3.4vw,52px);right:clamp(12px,3.4vw,52px);display:flex;justify-content:space-between;pointer-events:none}
+.top p{display:flex;gap:8px;margin:0}
+.top::before{content:"";position:absolute;z-index:-1;inset:-20px -100vw -8px;background:var(--page);opacity:0;transition:opacity .2s}
+.top.past::before{opacity:1}
+.top .pill{min-height:44px;padding:0 16px;font-size:15px}
+.top .todo{border-style:dashed;color:var(--soft);cursor:default}
+#game{position:relative;height:100vh;height:100svh;min-height:540px;overflow:hidden;-webkit-user-select:none;user-select:none}
+#game.pulling .stage{touch-action:none}
+#game canvas{position:absolute;inset:0;width:100%;height:100%}
+#game .stage,#game .over{opacity:0;transition:opacity .3s}
+#game.ready .stage,#game.ready .over{opacity:1}
+#game .stage{inset:auto}
+#game .over{pointer-events:none;z-index:2}
+#game.whole .stage{opacity:0;transition:opacity .1s .9s}
+#game .say{position:absolute;z-index:4;left:clamp(20px,4.5vw,72px);right:auto;top:var(--head,80px);max-width:var(--col,30em);pointer-events:none}
+#game h1{margin:0;max-width:11.5em;font:600 clamp(28px,3.7vw,52px)/1.08 Archivo,system-ui,sans-serif;letter-spacing:-.02em;text-wrap:balance}
+#game .say p{margin:.7em 0 0;max-width:30em;text-wrap:balance;color:var(--soft)}
+#game .fade{transition:opacity .28s ease}
+#game .fade.off{opacity:0}
+#game.there .say{left:0;right:0;top:clamp(60px,8.8vh,84px);max-width:none;text-align:center;color:#16171b}
+#game.there h1{max-width:none;padding:0 16px}
+#game.there .say p{display:none}
+#game .go{margin-top:clamp(12px,2.2vh,20px);min-height:52px;padding:0 26px;border-radius:26px;border-color:#16171b;background:#16171b;color:#fff;font-size:18px;font-weight:600;animation:up .5s ease both}
+#game .piece{position:absolute;left:0;top:0;padding:0;border:0;border-radius:14px;background:none;cursor:grab;touch-action:none;visibility:hidden;z-index:3;will-change:transform}
+#game .piece canvas{position:absolute;inset:auto;max-width:none;pointer-events:none;cursor:inherit}
+#game .piece.held{z-index:5;cursor:grabbing}
+#game.whole .piece{opacity:0;transition:opacity .35s;pointer-events:none}
+#game.there .piece{display:none}
+#game nav{position:absolute;z-index:4;left:clamp(16px,4.3vw,68px);right:clamp(16px,4.3vw,68px);bottom:clamp(16px,4.5vh,44px);display:flex;gap:10px;align-items:center;pointer-events:none;transition:bottom .5s ease}
+#game.there nav{bottom:calc(var(--peek) + clamp(14px,2.4vh,24px))}
+#game .sound{margin-left:auto}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+#projects{position:relative;z-index:6;max-width:1320px;margin:0 auto;padding:30px clamp(16px,3.4vw,40px) 90px;outline:none;scroll-margin-top:36px}
+#projects.up{margin-top:calc(-1*var(--peek));animation:up .7s ease both}
+#projects .line{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.line path{fill:none;stroke-linecap:round;stroke-linejoin:round}.line .edge{stroke:rgba(120,0,62,.34);stroke-width:9.6}.line .pink{stroke:#FC0082;stroke-width:7.4}
+#projects h2,#projects .sub{position:relative;margin:0 0 0 calc(var(--tx,0px) - clamp(16px,3.4vw,40px));text-wrap:balance}
+#projects h2{font:600 clamp(26px,2.7vw,38px)/1.15 Archivo,system-ui,sans-serif;letter-spacing:-.015em}
+#projects .sub{margin-top:8px;color:var(--soft)}
+#projects ul{position:relative;margin:0 auto;padding:78px 0 0;max-width:1160px;list-style:none;display:grid;gap:clamp(84px,9vw,124px)}
+#projects .work{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;scroll-margin-top:84px;outline:none}
+#projects .work:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}#projects .work:nth-child(even) .pic{order:2}
+#projects .pic{position:relative;aspect-ratio:4/3;transform-origin:50% 0;rotate:var(--r,0deg);cursor:pointer;filter:drop-shadow(1.5px 4px 5px rgba(40,28,10,.26))}
+#projects .pic img,#projects .pic canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+#projects .pic canvas{opacity:0;transition:opacity .25s}#projects .pic.on canvas{opacity:1}#projects .pic.on img{opacity:0;transition:opacity 0s .25s}
+#projects .pic::before,#projects .pic::after{content:"";position:absolute;z-index:1;top:-7px;left:21%;width:30px;height:32px;border-radius:4px 4px 2px 2px;background:linear-gradient(#fff 12px,transparent 12px) no-repeat,#ece9e1;box-shadow:0 1.5px 2.5px rgba(40,28,10,.28)}
+#projects .pic::after{left:auto;right:21%}
+#projects .name{display:flex;align-items:center;gap:16px}
+#projects .stop{flex:none;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center}#projects .stop:hover{border-color:var(--ink)}
+#projects .stop::before{content:"";width:13px;height:14px;background:linear-gradient(90deg,currentColor 4px,transparent 4px 9px,currentColor 9px)}
+#projects .held .stop::before{width:13px;height:15px;margin-left:3px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+#projects .stop:focus-visible,#projects ol button:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+#projects h3{margin:0;font:600 clamp(28px,3.1vw,44px)/1.1 Archivo,system-ui,sans-serif;letter-spacing:-.02em}
+#projects .q{margin:12px 0 0;font-size:clamp(18px,1.55vw,21px);line-height:1.35;text-wrap:balance}
+#projects ol{margin:20px 0 0 -10px;padding:0;list-style:none}
+#projects ol button{display:flex;gap:14px;align-items:center;width:100%;min-height:48px;padding:6px 10px;border:0;border-radius:12px;background:none;color:var(--soft);font:inherit;font-size:17px;line-height:1.35;text-align:left;cursor:pointer;transition:color .2s}
+#projects ol button:hover{color:var(--ink)}
+#projects ol span{text-wrap:balance}
+#projects ol b{flex:none;width:32px;height:32px;border:1.5px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:15px;font-weight:600;transition:background .2s,color .2s,border-color .2s}
+#projects ol .now button{color:var(--ink)}#projects ol .now b{background:var(--pink);border-color:var(--pink);color:var(--page)}
+#projects .tells>.now{margin:18px 0 0;color:var(--soft);font-size:16px}
+#projects.run .pic{animation:swing 1.5s calc(var(--i)*.16s + .5s) ease-out}
+@keyframes swing{0%{rotate:var(--r)}18%{rotate:calc(var(--r) + 1.5deg)}40%{rotate:calc(var(--r) - 1deg)}62%{rotate:calc(var(--r) + .6deg)}82%{rotate:calc(var(--r) - .25deg)}100%{rotate:var(--r)}}
+@media(max-width:820px){#projects .work,#projects .work:nth-child(even){grid-template-columns:minmax(0,1fr);gap:22px;max-width:600px;margin:0 auto;width:100%}#projects .work:nth-child(even) .pic{order:0}#projects ul{gap:76px}}
+@media(max-width:620px){#projects .pic::before,#projects .pic::after{width:24px;height:28px}#projects .name{justify-content:space-between}.pill{padding:0 15px;font-size:15px}.top .pill{padding:0 13px}#game .go{font-size:17px}}
+@media(prefers-reduced-motion:reduce){#game .fade,#game .stage,#game .over,#game.whole .piece{transition:none}#game .go,#projects.up,#projects.run .pic{animation:none}}

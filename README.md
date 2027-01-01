@@ -1,0 +1,69 @@
+<p align="right"><a href="https://www.linkedin.com/in/thisisnikhildixit/">LinkedIn</a></p>
+
+<a href="https://ndixit117.github.io/NDixit117/"><picture>
+<source media="(prefers-reduced-motion:reduce) and (prefers-color-scheme:dark)" srcset="docs/film-dark-still.png">
+<source media="(prefers-reduced-motion:reduce)" srcset="docs/film-light-still.png">
+<source media="(prefers-color-scheme: dark)" type="image/avif" srcset="docs/film-dark.avif">
+<source media="(prefers-color-scheme: light)" type="image/avif" srcset="docs/film-light.avif">
+<img src="docs/film-light-still.png" width="100%" alt="A paper cut-out of a person in a pink jumper stands in a tangle of string, holding the end of a pink thread, with the words: I live in ambiguity. I soak up your work until I’m the expert in it. Then I build what it needs. In a clinic they put on a white coat and pull the thread through a new tangle, and it tightens into a lookout tower. Then the next place. And the next. A bank gets a bridge, an app a boat, a school a spiral staircase, a concert hall a sheet of music. The picture steps back: all five stand together, with the person in the middle and one pink thread through all of them. I’m the common thread.">
+</picture></a>
+
+**[Play it yourself](https://ndixit117.github.io/NDixit117/)** with the sound on.
+
+## Things I built
+
+The code is private. The ideas aren’t.
+
+<a href="https://ndixit117.github.io/NDixit117/#magpie"><picture>
+<source media="(prefers-reduced-motion:reduce)" srcset="docs/art/show-magpie.webp">
+<source type="image/avif" srcset="docs/magpie.avif">
+<img src="docs/art/show-magpie.webp" width="400" align="left" alt="A paper magpie sits on her nest while grey scraps drift by. A yellow star catches her eye. She fetches it, tucks it into the nest and ties on a tag that says: that yellow! Later a person in a pink jumper sits stuck at a laptop. The magpie digs through her nest and brings them the star.">
+</picture></a>
+
+### Magpie
+
+**“I save good things, then forget them.”**
+
+1. Something catches my eye.
+2. Magpie keeps it, with why I liked it.
+3. When I’m stuck, it brings back the right one.
+
+My own library, up and running.
+
+<br clear="left">
+
+<a href="https://ndixit117.github.io/NDixit117/#talent"><picture>
+<source media="(prefers-reduced-motion:reduce)" srcset="docs/art/show-talent.webp">
+<source type="image/avif" srcset="docs/talent.avif">
+<img src="docs/art/show-talent.webp" width="400" align="left" alt="Three hands push a star, a circle and a square around a card that asks: Who do we need? They settle on a builder, curious, calm, and stamp it agreed. Rows of identical paper people unfold. A needle with pink thread runs through them and three turn into real people. Threads lead from the card to what each of them has. One has all three: built one before, asks why, stays calm.">
+</picture></a>
+
+### Talent
+
+**“On paper, everyone looks the same.”**
+
+1. The team agrees on what matters.
+2. Talent looks through a lot of people.
+3. It shows who fits, and why.
+
+A hiring portal, running at EPIC World.
+
+<br clear="left">
+
+<a href="https://ndixit117.github.io/NDixit117/#echo"><picture>
+<source media="(prefers-reduced-motion:reduce)" srcset="docs/art/show-echo.webp">
+<source type="image/avif" srcset="docs/echo.avif">
+<img src="docs/art/show-echo.webp" width="400" align="left" alt="Someone talks about a tea shop, a rickshaw and a fruit cart, and the sound runs along a pink thread into a phone. The thread comes out as handwriting on a page, with photos. The pages fly into a blue book called The trip. It opens, and the whole street stands up out of it.">
+</picture></a>
+
+### Echo
+
+**“The best stories from a trip never get written down.”**
+
+1. Someone says what they saw.
+2. Echo writes it down.
+3. The whole trip opens as a book.
+
+A voice notebook, running at EPIC World.
+
+<br clear="left">
