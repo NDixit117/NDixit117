@@ -12,7 +12,7 @@ The code is private. The ideas aren’t.
 
 ### Magpie
 
-**“I save good things, then forget them.”**
+**“What good is an idea you can’t find when you need it?”**
 
 1. Something catches my eye.
 2. Magpie keeps it, with why I liked it.
@@ -26,7 +26,7 @@ My own library, up and running.
 
 ### Talent
 
-**“On paper, everyone looks the same.”**
+**“How much of a person fits on a résumé?”**
 
 1. The team agrees on what matters.
 2. Talent looks through a lot of people.
@@ -40,7 +40,7 @@ A hiring portal, running at EPIC World.
 
 ### Echo
 
-**“The best stories from a trip never get written down.”**
+**“How much of a journey survives the journey home?”**
 
 1. Someone says what they saw.
 2. Echo writes it down.

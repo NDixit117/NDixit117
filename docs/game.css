@@ -26,12 +26,13 @@
 #game .say{position:absolute;z-index:4;left:clamp(20px,4.5vw,72px);right:auto;top:var(--head,80px);max-width:var(--col,30em);pointer-events:none}
 #game h1{margin:0;max-width:11.5em;font:600 clamp(28px,3.7vw,52px)/1.08 Archivo,system-ui,sans-serif;letter-spacing:-.02em;text-wrap:balance}
 #game .say p{margin:.7em 0 0;max-width:30em;text-wrap:balance;color:var(--soft)}
+#game .say .then{margin-top:.5em;color:var(--ink);font-weight:600}
 #game .fade{transition:opacity .28s ease}
 #game .fade.off{opacity:0}
-#game.there .say{left:0;right:0;top:clamp(60px,8.8vh,84px);max-width:none;text-align:center;color:#16171b}
+#game.there .say{left:0;right:0;top:clamp(54px,7.6vh,84px);max-width:none;text-align:center;color:#16171b}
 #game.there h1{max-width:none;padding:0 16px}
-#game.there .say p{display:none}
-#game .go{margin-top:clamp(12px,2.2vh,20px);min-height:52px;padding:0 26px;border-radius:26px;border-color:#16171b;background:#16171b;color:#fff;font-size:18px;font-weight:600;animation:up .5s ease both}
+#game.there .say p{max-width:none;margin:.35em 0 0;padding:0 24px;color:#16171b}#game.there .say .then{display:none}
+#game .go{margin-top:clamp(8px,1.6vh,20px);min-height:52px;padding:0 26px;border-radius:26px;border-color:#16171b;background:#16171b;color:#fff;font-size:18px;font-weight:600;animation:up .5s ease both}
 #game .piece{position:absolute;left:0;top:0;padding:0;border:0;border-radius:14px;background:none;cursor:grab;touch-action:none;visibility:hidden;z-index:3;will-change:transform}
 #game .piece canvas{position:absolute;inset:auto;max-width:none;pointer-events:none;cursor:inherit}
 #game .piece.held{z-index:5;cursor:grabbing}
@@ -45,6 +46,8 @@
 /* the whole picture once more, at the foot of the page */
 .open.foot{overflow:clip}
 #game.end .sound,#game.end .go{display:none}#game.end .over,#game.end .stage{transition:none}
+@media(max-height:760px){#game .go{min-height:46px}}
+@media(max-width:620px) and (max-height:700px){#game.there .say{top:58px}#game.there .say p{font-size:15px;line-height:1.35}#game .go{min-height:44px}}
 @keyframes up{from{opacity:0;transform:translateY(14px)}}
 #projects{position:relative;z-index:6;max-width:1320px;margin:0 auto;padding:30px clamp(16px,3.4vw,40px) 90px;outline:none;scroll-margin-top:36px}
 #projects.up{margin-top:calc(-1*var(--peek));animation:up .7s ease both}
@@ -77,6 +80,8 @@
 #projects .tells>.now{margin:18px 0 0;color:var(--soft);font-size:16px}
 #projects.run .pic{animation:swing 1.5s calc(var(--i)*.16s + .5s) ease-out}
 @keyframes swing{0%{rotate:var(--r)}18%{rotate:calc(var(--r) + 1.5deg)}40%{rotate:calc(var(--r) - 1deg)}62%{rotate:calc(var(--r) + .6deg)}82%{rotate:calc(var(--r) - .25deg)}100%{rotate:var(--r)}}
-@media(max-width:820px){#projects .work,#projects .work:nth-child(even){grid-template-columns:minmax(0,1fr);gap:22px;max-width:600px;margin:0 auto;width:100%}#projects .work:nth-child(even) .pic{order:0}#projects ul{gap:76px}}
-@media(max-width:620px){#projects .pic::before,#projects .pic::after{width:24px;height:28px}#projects .name{justify-content:space-between}.pill{padding:0 15px;font-size:15px}.top .pill{padding:0 13px}#game .go{font-size:17px}}
+#projects .last{max-width:1160px;margin:clamp(96px,10vw,140px) auto 0}
+#projects .last h2{margin:0;font-size:clamp(28px,3.1vw,44px)}#projects .last p{margin:20px 0 0;font-size:clamp(18px,1.55vw,21px);line-height:1.6}#projects .last p+p{font-weight:600}
+@media(max-width:820px){#projects .last{max-width:600px;margin-top:84px}#projects .work,#projects .work:nth-child(even){grid-template-columns:minmax(0,1fr);gap:22px;max-width:600px;margin:0 auto;width:100%}#projects .work:nth-child(even) .pic{order:0}#projects ul{gap:76px}}
+@media(max-width:620px){#projects .pic::before,#projects .pic::after{width:24px;height:28px}#projects .name{justify-content:space-between}.pill{padding:0 15px;font-size:15px}.top .pill{padding:0 13px}#game .go{font-size:17px}#game nav{gap:6px}#game nav .pill{padding:0 clamp(9px,2.9vw,15px);font-size:clamp(13.5px,3.75vw,15px)}}
 @media(prefers-reduced-motion:reduce){#game .fade,#game .stage,#game .over,#game.whole .piece{transition:none}#game .go,#projects.up,#projects.run .pic,#game .sound.ask{animation:none}}
