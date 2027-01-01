@@ -40,6 +40,10 @@
 #game nav{position:absolute;z-index:4;left:clamp(16px,4.3vw,68px);right:clamp(16px,4.3vw,68px);bottom:clamp(16px,4.5vh,44px);display:flex;gap:10px;align-items:center;pointer-events:none;transition:bottom .5s ease}
 #game.there nav{bottom:calc(var(--peek) + clamp(14px,2.4vh,24px))}
 #game .sound{margin-left:auto}
+.top .sound{display:none}.top.past .sound{display:inline-flex}
+/* the whole picture once more, at the foot of the page */
+.open.foot{overflow:clip}
+#game.end .sound,#game.end .go{display:none}#game.end .over,#game.end .stage{transition:none}
 @keyframes up{from{opacity:0;transform:translateY(14px)}}
 #projects{position:relative;z-index:6;max-width:1320px;margin:0 auto;padding:30px clamp(16px,3.4vw,40px) 90px;outline:none;scroll-margin-top:36px}
 #projects.up{margin-top:calc(-1*var(--peek));animation:up .7s ease both}
