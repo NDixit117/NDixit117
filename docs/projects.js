@@ -15,6 +15,12 @@
   new IntersectionObserver(l => { if (l.some(e => e.isIntersecting && e.intersectionRatio > .25)) run() }, { threshold: [0, .25, .3] }).observe(box);
   /* below the picture, the links at the top get a strip of paper behind them */
   const top = document.querySelector('.open .top'), past = () => top.classList.toggle('past', box.getBoundingClientRect().top < 56); addEventListener('scroll', past, { passive: true }); addEventListener('resize', past);
+  /* how each one works: a sheet that hangs on the same thread. Escape, Close, or a click beside it puts it away */
+  for (const b of box.querySelectorAll('.more')) {
+    const d = document.getElementById('how-' + b.dataset.how), paper = d.querySelector('.sheet'), still = on => document.documentElement.classList.toggle('sheet-open', on) /* the page behind stays where it is */, shut = () => { d.close ? d.close() : d.removeAttribute('open'); still(false) };
+    const string = () => { if (!d.open) return; const r = d.getBoundingClientRect(), a = r.width * .21 + 15, c = r.width * .79 - 15, l = -r.left - 20, e = document.documentElement.clientWidth - r.left + 20; for (const p of d.querySelectorAll('.line path')) p.setAttribute('d', `M${l} -24Q${(l + a) / 2} ${8 + Math.min(12, (a - l) * .04)} ${a} 2Q${(a + c) / 2} 6 ${c} 2Q${(c + e) / 2} ${8 + Math.min(12, (e - c) * .04)} ${e} -28`) };
+    b.addEventListener('click', () => { d.showModal ? d.showModal() : d.setAttribute('open', ''); still(true); paper.scrollTop = 0; string() }); d.addEventListener('close', () => { still(false); b.focus({ preventScroll: true }) }); addEventListener('resize', string);
+    d.querySelector('.x').addEventListener('click', shut); d.addEventListener('click', e => { if (e.target === d) shut() }) }
   /* the links to this part glide down the page */
   for (const a of document.querySelectorAll('a[href="#projects"]')) a.addEventListener('click', e => { e.preventDefault(); box.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' }); box.focus({ preventScroll: true }) });
 }

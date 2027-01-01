@@ -20,6 +20,8 @@ The code is private. The ideas aren’t.
 
 My own library, up and running.
 
+[How it works](how-it-works/magpie.md)
+
 <br clear="left">
 
 <a href="https://ndixit117.github.io/NDixit117/#talent"><picture><source media="(prefers-reduced-motion:reduce)" srcset="docs/art/show-talent.webp"><source type="image/avif" srcset="docs/talent.avif"><img src="docs/art/show-talent.webp" width="400" align="left" alt="Three hands push a star, a circle and a square around a card that asks: Who do we need? They settle on a builder, curious, calm, and stamp it agreed. Rows of identical paper people unfold. A needle with pink thread runs through them and three turn into real people. Threads lead from the card to what each of them has. One has all three: built one before, asks why, stays calm."></picture></a>
@@ -33,6 +35,8 @@ My own library, up and running.
 3. It shows who fits, and why.
 
 A hiring portal, running at EPIC World.
+
+[How it works](how-it-works/talent.md)
 
 <br clear="left">
 
@@ -48,4 +52,24 @@ A hiring portal, running at EPIC World.
 
 A voice notebook, running at EPIC World.
 
+[How it works](how-it-works/echo.md)
+
 <br clear="left">
+
+<a href="https://ndixit117.github.io/NDixit117/#maps"><picture><source media="(prefers-reduced-motion:reduce)" srcset="docs/art/show-maps.webp"><source type="image/avif" srcset="docs/maps.avif"><img src="docs/art/show-maps.webp" width="400" align="left" alt="A paper map unfolds and is cut into small hexagons. They turn over one by one and show what is there: homes, shops, fields, a river, children on their way to school, one clinic. In three of them the clinic is only a dotted outline. Someone types: Where should we go next? A pink thread runs from the question through the map and stops at one hexagon. It steps forward, and three tags say why: lots of homes, a good road, no clinic yet."></picture></a>
+
+### Ask the map
+
+**“What would a map tell you, if you could ask?”**
+
+1. We cut a place into small hexagons.
+2. Each one learns what is there, and what isn’t.
+3. Someone asks. The map answers, and says why.
+
+Maps with AI inside, running at EPIC World.
+
+[How it works](how-it-works/maps.md)
+
+<br clear="left">
+
+<a href="https://ndixit117.github.io/NDixit117/"><picture><source media="(max-width: 600px)" srcset="docs/places-small.webp"><img src="docs/places.webp" width="100%" alt="A paper map of India. The pink thread runs on through five places, one after another. 1, Kanpur: born and brought up. 2, Tezpur: computer science. 3, Nashik: my own startup. 4, Kashipur: MBA. 5, Bangalore: where I build now. There the needle waits."></picture></a>
