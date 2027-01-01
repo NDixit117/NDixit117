@@ -2,7 +2,7 @@
 
 # Ask the map
 
-**“What would a map tell you, if you could ask?”**
+**“What can a place tell us about what it needs?”**
 
 <a href="https://ndixit117.github.io/NDixit117/#maps"><picture><source media="(prefers-reduced-motion:reduce)" srcset="../docs/art/show-maps.webp"><source type="image/avif" srcset="../docs/maps.avif"><img src="../docs/art/show-maps.webp" width="600" alt="A paper map unfolds and is cut into small hexagons. They turn over one by one and show what is there: homes, shops, fields, a river, children on their way to school, one clinic. In three of them the clinic is only a dotted outline. Someone types: Where should we go next? A pink thread runs from the question through the map and stops at one hexagon. It steps forward, and three tags say why: lots of homes, a good road, no clinic yet."></picture></a>
 
@@ -22,7 +22,7 @@ Maps you can talk to. You ask, and the map answers with its reasons.
 
 ## What I learned
 
-An answer isn’t enough. People want to know why before they act on it.
+Knowing where something is missing is often more valuable than knowing where it exists.
 
 ## Built with
 

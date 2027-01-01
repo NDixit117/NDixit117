@@ -29,5 +29,5 @@ Why I liked something helps me more than the thing itself.
 - **Telegram**: where I drop things
 - **Gemini**: answers me in the chat
 - **Claude**: sorts, and finds what fits
-- **Python**: holds it all together
+- **Python**: connects the different parts of the system
 - **GitHub**: keeps every note, and its history

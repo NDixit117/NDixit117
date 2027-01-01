@@ -8,6 +8,8 @@
 
 The code is private. The ideas aren’t.
 
+Much of what I build today grows out of my work at [EPIC World](https://epicworld.com/), where we seek to understand the lives, aspirations and economic potential of India’s entrepreneurial households.
+
 <a href="https://ndixit117.github.io/NDixit117/#magpie"><picture><source media="(prefers-reduced-motion:reduce)" srcset="docs/art/show-magpie.webp"><source type="image/avif" srcset="docs/magpie.avif"><img src="docs/art/show-magpie.webp" width="400" align="left" alt="A paper magpie sits on her nest while grey scraps drift by. A yellow star catches her eye. She fetches it, tucks it into the nest and ties on a tag that says: that yellow! Later a person in a pink jumper sits stuck at a laptop. The magpie digs through her nest and brings them the star."></picture></a>
 
 ### Magpie
@@ -15,10 +17,10 @@ The code is private. The ideas aren’t.
 **“What good is an idea you can’t find when you need it?”**
 
 1. Something catches my eye.
-2. Magpie keeps it, with why I liked it.
+2. Magpie remembers what caught my attention and why.
 3. When I’m stuck, it brings back the right one.
 
-My own library, up and running.
+A personal project.
 
 [How it works](how-it-works/magpie.md)
 
@@ -31,10 +33,10 @@ My own library, up and running.
 **“How much of a person fits on a résumé?”**
 
 1. The team agrees on what matters.
-2. Talent looks through a lot of people.
+2. Talent looks for evidence of those qualities.
 3. It shows who fits, and why.
 
-A hiring portal, running at EPIC World.
+A hiring platform, built at EPIC World.
 
 [How it works](how-it-works/talent.md)
 
@@ -46,11 +48,11 @@ A hiring portal, running at EPIC World.
 
 **“How much of a journey survives the journey home?”**
 
-1. Someone says what they saw.
-2. Echo writes it down.
+1. Capture a moment while it’s still fresh.
+2. Echo turns spoken observations into written stories.
 3. The whole trip opens as a book.
 
-A voice notebook, running at EPIC World.
+A voice notebook, built at EPIC World.
 
 [How it works](how-it-works/echo.md)
 
@@ -60,16 +62,16 @@ A voice notebook, running at EPIC World.
 
 ### Ask the map
 
-**“What would a map tell you, if you could ask?”**
+**“What can a place tell us about what it needs?”**
 
-1. We cut a place into small hexagons.
-2. Each one learns what is there, and what isn’t.
-3. Someone asks. The map answers, and says why.
+1. We look at a place, neighbourhood by neighbourhood.
+2. We understand who lives there, what’s available and what’s missing.
+3. Ask where an opportunity lies. The map shows you why.
 
-Maps with AI inside, running at EPIC World.
+Part of the intelligence environment we’re building at EPIC World.
 
 [How it works](how-it-works/maps.md)
 
 <br clear="left">
 
-<a href="https://ndixit117.github.io/NDixit117/"><picture><source media="(max-width: 600px)" srcset="docs/places-small.webp"><img src="docs/places.webp" width="100%" alt="A paper map of India. The pink thread runs on through five places, one after another. 1, Kanpur: born and brought up. 2, Tezpur: computer science. 3, Nashik: my own startup. 4, Kashipur: MBA. 5, Bangalore: where I build now. There the needle waits."></picture></a>
+<a href="https://ndixit117.github.io/NDixit117/"><picture><source media="(max-width: 600px)" srcset="docs/places-small.webp"><img src="docs/places.webp" width="100%" alt="A paper map of India. The pink thread runs on through five places, one after another. 1, Kanpur: Where I grew up. 2, Tezpur: Where I learnt to code. 3, Nashik: Where I started a company. 4, Kashipur: Where I studied business. 5, Bangalore: Building at EPIC World. There the needle waits."></picture></a>
